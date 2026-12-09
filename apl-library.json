@@ -1,20 +1,20 @@
 {
-  "name": "shadowexif",
-  "package": "shadowexif",
-  "version": "1.0.0",
-  "title": "مكتبة shadowexif — مكتبة shadowexif للغة APL للغة APL",
-  "description": "مكتبة shadowexif للغة APL. كلمات عربية للغة APL تلف حزمة shadowexif.",
-  "entry": "shadowexif_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "shadowexif"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "shadowexif"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-shadowexif"
+ "name": "shadowexif",
+ "package": "shadowexif",
+ "version": "1.0.0",
+ "title": "مكتبة shadowexif للغة APL",
+ "description": "مكتبة shadowexif للغة APL. كلمات عربية للغة APL تلف حزمة shadowexif.",
+ "entry": "shadowexif_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "shadowexif"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "shadowexif"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-shadowexif"
 }
